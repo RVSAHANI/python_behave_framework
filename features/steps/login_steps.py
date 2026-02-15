@@ -1,7 +1,7 @@
 from behave import given, when, then
-from behave.api.pending_step import StepNotImplementedError
+
 from selenium import webdriver
-from selenium.webdriver.common.by import By
+
 
 from pages.home_page import HomePage
 from pages.login_page import LoginPage

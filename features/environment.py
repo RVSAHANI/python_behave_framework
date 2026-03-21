@@ -14,4 +14,6 @@ def after_scenario(context, scenario):
             name="Failure Screenshot",
             attachment_type=allure.attachment_type.PNG
         )
-    context.driver.quit()
+    if hasattr(context, "driver"):
+        context.driver.quit()
+
